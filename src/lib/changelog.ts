@@ -14,7 +14,7 @@ export type Release = {
 };
 
 /** Versão atual do sistema (mantenha em sincronia com package.json). */
-export const APP_VERSION = "0.121.0";
+export const APP_VERSION = "0.121.1";
 
 export const TIPO_MUDANCA_INFO: Record<
   TipoMudanca,
@@ -28,6 +28,18 @@ export const TIPO_MUDANCA_INFO: Record<
 
 /** Releases, do mais recente para o mais antigo. */
 export const CHANGELOG: Release[] = [
+  {
+    versao: "0.121.1",
+    data: "2026-11-30",
+    titulo: "Os e-mails automáticos estão pausados",
+    mudancas: [
+      {
+        tipo: "melhoria",
+        texto:
+          "Os avisos de imóveis também deixaram de ser enviados por e-mail. Por ora, o Loca não envia nenhum e-mail automático; os vencimentos continuam aparecendo nas telas.",
+      },
+    ],
+  },
   {
     versao: "0.121.0",
     data: "2026-10-23",

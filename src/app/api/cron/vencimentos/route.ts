@@ -1,3 +1,12 @@
+// ⚠️ DESAGENDADA EM 30/11/2026, a pedido do Evandro: por ora, nenhum e-mail
+// automático. A rota continua funcionando e pode ser chamada à mão com o
+// `CRON_SECRET`; o que saiu foi a entrada no `vercel.json`.
+//
+// Motivo do incômodo: com `EMAIL_MODO_TESTE` ligado o `notificacao_log` não é
+// gravado (ver o fim desta rota), então os mesmos avisos de imóvel voltavam
+// TODO DIA às 05:00 para a caixa de teste. Para religar, desligue o modo de
+// teste na Vercel e devolva a entrada `"0 8 * * *"` ao `vercel.json`.
+
 import { fraseDoAviso, servicosParaAvisar } from "@/lib/servicos/vencimento";
 import { NextResponse } from "next/server";
 import { addDays, differenceInCalendarDays, format } from "date-fns";

@@ -7,6 +7,14 @@ segue [SemVer](https://semver.org/lang/pt-BR/).
 > Fonte única para a tela **Novidades**: [`src/lib/changelog.ts`](src/lib/changelog.ts).
 > Ao concluir uma alteração, atualize **os dois** (ver processo em `AGENTS.md`).
 
+## [0.121.1] - 2026-11-30
+
+### Alterado
+
+- Sai do `vercel.json` o cron `vencimentos`, o último que enviava e-mail. Com
+  `EMAIL_MODO_TESTE` ligado ele não grava `notificacao_log` e reenviava os
+  mesmos avisos de imóvel todo dia às 05:00. A rota continua chamável à mão.
+
 ## [0.121.0] - 2026-10-23
 
 ### Alterado
