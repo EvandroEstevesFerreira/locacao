@@ -35,7 +35,7 @@ empresa, que é **compartilhada entre sistemas**.
 
 ## 2. Autenticação
 
-**Base:** `https://rest.megaerp.online`
+**Base:** `https://rest-mega.seniorcloud.com.br`
 
 ```
 POST /api/Auth/SignIn
@@ -295,7 +295,7 @@ contrato por id), `Mega.Erp.Contabilidade.Lancamentos.Server.json`,
 rota. Foi assim que o módulo de contratos foi encontrado.
 
 ⚠️ **Os specs não declaram `servers`/`host`.** Todos parecem viver em
-`https://rest.megaerp.online`, mas confirme antes de assumir.
+`https://rest-mega.seniorcloud.com.br`, mas confirme antes de assumir.
 
 ⚠️ **Spec não é contrato.** Em vários pontos o comportamento real diverge do
 declarado (capitalização de parâmetro, formato de data, tipo de campo). **Meça.**

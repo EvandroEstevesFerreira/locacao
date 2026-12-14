@@ -14,7 +14,7 @@ export type Release = {
 };
 
 /** Versão atual do sistema (mantenha em sincronia com package.json). */
-export const APP_VERSION = "0.121.1";
+export const APP_VERSION = "0.121.2";
 
 export const TIPO_MUDANCA_INFO: Record<
   TipoMudanca,
@@ -28,6 +28,18 @@ export const TIPO_MUDANCA_INFO: Record<
 
 /** Releases, do mais recente para o mais antigo. */
 export const CHANGELOG: Release[] = [
+  {
+    versao: "0.121.2",
+    data: "2026-12-14",
+    titulo: "Novo endereço do Mega",
+    mudancas: [
+      {
+        tipo: "correcao",
+        texto:
+          "A consulta de pagamentos no Mega passou a usar o novo endereço do ERP, que mudou de servidor. Sem isso, a seção \"No Mega\" e a fila de conciliação deixariam de ser atualizadas.",
+      },
+    ],
+  },
   {
     versao: "0.121.1",
     data: "2026-11-30",

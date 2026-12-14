@@ -4,7 +4,7 @@ Guia portátil. Escrito a partir do que foi **medido** contra a API em
 17/09/2026, não do que a documentação do fornecedor promete — onde os dois
 divergem, está marcado.
 
-Base: `https://rest.megaerp.online`
+Base: `https://rest-mega.seniorcloud.com.br`
 
 ---
 
@@ -266,7 +266,7 @@ param([Parameter(Mandatory=$true)][string]$Rota)
 $ErrorActionPreference = 'Stop'
 $arqCred = 'C:\temp\mega_cred.txt'   # TENANT=... USER=... PASSWORD=...
 $arqTok  = 'C:\temp\mega_token.txt'
-$base    = 'https://rest.megaerp.online'
+$base    = 'https://rest-mega.seniorcloud.com.br'
 
 $cred = @{}
 Get-Content $arqCred | ForEach-Object {

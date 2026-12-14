@@ -7,6 +7,15 @@ segue [SemVer](https://semver.org/lang/pt-BR/).
 > Fonte única para a tela **Novidades**: [`src/lib/changelog.ts`](src/lib/changelog.ts).
 > Ao concluir uma alteração, atualize **os dois** (ver processo em `AGENTS.md`).
 
+## [0.121.2] - 2026-12-14
+
+### Corrigido
+
+- O Mega mudou de servidor: a base da API passa de `rest.megaerp.online` para
+  `rest-mega.seniorcloud.com.br` em `src/lib/mega/cliente.ts`, no
+  `scripts/mega-pagamentos.ps1` e nos dois guias em `docs/`. Só o endereço
+  mudou; credenciais e rotas são as mesmas.
+
 ## [0.121.1] - 2026-11-30
 
 ### Alterado

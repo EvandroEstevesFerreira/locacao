@@ -22,7 +22,7 @@ $ErrorActionPreference = 'Stop'
 
 $arqCred = 'C:\temp\mega_cred.txt'
 $arqTok = 'C:\temp\mega_token.txt'
-$base = 'https://rest.megaerp.online'
+$base = 'https://rest-mega.seniorcloud.com.br'
 
 if (-not (Test-Path $arqCred)) {
   Write-Host "Credencial nao encontrada em $arqCred."

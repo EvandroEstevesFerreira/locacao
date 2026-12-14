@@ -22,7 +22,7 @@ import {
  * autenticação NUNCA é repetida automaticamente.
  */
 
-const BASE = "https://rest.megaerp.online";
+const BASE = "https://rest-mega.seniorcloud.com.br";
 
 /**
  * A validade do token quando o Mega NÃO disser qual é.
